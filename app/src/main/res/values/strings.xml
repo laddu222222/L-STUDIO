@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">L-STUDIO</string>
+    <string name="studio_tagline">Creative Workspace &amp; Briefs</string>
+    <string name="repo_banner_title">Imported from laddu222222/L-STUDIO</string>
+    <string name="repo_banner_subtitle">The source repository contained README.md (# L-STUDIO) with no existing code. Ready to draft your studio briefs.</string>
+    <string name="section_briefs">Studio Briefs</string>
+    <string name="section_palette">Studio System</string>
+    <string name="empty_briefs_title">No studio briefs yet</string>
+    <string name="empty_briefs_body">Tap New Brief to capture a concept, visual direction, or sprint note for L-STUDIO.</string>
+    <string name="action_new_brief">New Brief</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_pin">Toggle pin</string>
+    <string name="dialog_new_brief_title">Create Studio Brief</string>
+    <string name="label_brief_title">Project or concept title</string>
+    <string name="label_brief_notes">Creative direction &amp; notes</string>
+    <string name="label_brief_category">Discipline</string>
+    <string name="filter_all">All</string>
+    <string name="cd_hero_banner">L-STUDIO architectural studio desk banner</string>
+    <string name="cd_empty_studio">Isometric drafting table studio illustration</string>
+    <string name="cd_add_brief">Create new studio brief</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_system">System</string>
+    <string name="system_typography_title">Typography Pairing</string>
+    <string name="system_color_title">Color Tokens</string>
+    <string name="system_about_title">Project Shell</string>
+    <string name="system_about_body">Rewritten as a native Kotlin &amp; Jetpack Compose Material 3 Android application using Edge-to-Edge layout, local Google Fonts, and adaptive launcher icons.</string>
+</resources>
